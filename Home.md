@@ -42,7 +42,7 @@ Example of a Fluid Transformation Recipe:
     }
   ],
   "fluid": {
-    "tag": "water"
+    "tag": "water"                             // Another example of a fluid ingredient, this time using a tag.
   },
   "result": "lava",                            // since this only produces a single fluid, we just enter the fluid name here.
   "consume_items": true                        // Optional. Default: false
