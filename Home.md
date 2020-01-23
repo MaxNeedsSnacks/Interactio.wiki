@@ -27,6 +27,30 @@ Example of a Fluid to Item Crafting recipe:
 }
 ```
 
+And another one, this time using nbt tags to convert empty bottles to water bottles (which are actually considered a "potion"):
+```jsonc
+{
+  "type": "interactio:item_fluid_transform",
+  "inputs": [
+    {
+      "item":  "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "fluid": {
+    "fluid": "water"
+  },
+  "result": {
+    "item": "minecraft:potion",
+    "count": 1,
+    "nbt": {
+        "Potion": "minecraft:water"
+    }
+  },
+  "consume": 0.33
+}
+```
+
 Example of a Fluid Transformation Recipe:
 ```jsonc
 {
