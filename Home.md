@@ -23,7 +23,7 @@ Example of a Fluid to Item Crafting recipe:
     "item": "minecraft:scute",                  // This is the output of the recipe,
     "count": 6                                  // which has to be a single item stack here.
   },
-  "consume": true                               // Optional, can be Boolean or Number (chance). default: false / 0.0
+  "consume": 0.75                               // Optional, can be Boolean or Number (chance). default: false / 0.0
 }
 ```
 
