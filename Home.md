@@ -73,3 +73,50 @@ Example of a Fluid Transformation Recipe:
 
 }
 ```
+
+Example of an Item Explosion Recipe:
+```jsonc
+{
+  "type": "interactio:item_explode",
+  "inputs": [
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 1
+    },
+    {
+      "tag": "forge:dusts/redstone",
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "minecraft:ender_eye",
+    "count": 1,
+    "nbt": {
+      "display": {
+        "Name": "{ \"text\": \"a very special ender eye\" }"
+      },
+      "Enchantments": [
+        {
+          "id": "minecraft:channeling",
+          "lvl": 10
+        }
+      ],
+      "Tags": [
+        "special"
+      ]
+    }
+  },
+  "chance": 0.2                              // optional, defaults to 100% success.
+}
+```
+
+Example of a Block Explosion Recipe:
+```jsonc
+{
+  "type": "interactio:block_explode",
+  "input": "minecraft:netherrack",          // has to be either an id or a single item stack,
+  "result": "minecraft:obsidian",           // in both cases, it will try to look for a block with the id specified.
+  "chance": 0.2                             // chance that the recipe succeeds
+  "destroy": true                           // if the recipe fails, should the block be destroyed or just explode normally
+}
+```
