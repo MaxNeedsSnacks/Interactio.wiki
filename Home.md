@@ -55,7 +55,7 @@ Example of a Fluid Transformation Recipe:
 ```jsonc
 {
   "type": "interactio:fluid_fluid_transform",  // This is the type for any recipes that are (fluid + items) -> fluid
-  "inputs": [
+  "items": [
     {
       "tag": "minecraft:logs",                 // I'm honestly not 100% sure how reliable stack sizes > 64 are, but
       "count": 65                              // it worked in all of my test cases, so you should be fine™
@@ -65,7 +65,7 @@ Example of a Fluid Transformation Recipe:
       "count": 1
     }
   ],
-  "fluid": {
+  "input": {
     "tag": "water"                             // Another example of a fluid ingredient, this time using a tag.
   },
   "result": "lava",                            // since this only produces a single fluid, we just enter the fluid name here.
