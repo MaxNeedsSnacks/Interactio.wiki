@@ -1,14 +1,12 @@
-# General Recipe Syntax
-
-## How recipes are born (JSON and datapacks)
+# How recipes are born (JSON and datapacks)
 
 In this mod, recipes are created using recipe JSON files, using Vanilla Minecraft's datapack system. All in-world recipes are thus read from the `data/<namespace>/recipes` directory of a datapack (with `<namespace>` being any valid resource location namespace, like `minecraft`, `interactio` or `my_cool_recipes`). Because this system is simply based on Vanilla datapacks, you can refer to the relevant Minecraft Wiki entries for a general guide on [Datapack](https://minecraft.gamepedia.com/Data_pack) and [Recipe](https://minecraft.gamepedia.com/Recipe) syntax.
 
 There are, of course, a couple of differences though, for instance, in-world recipes aren't displayed in the vanilla recipe book (for more or less obvious reasons), so the `group` identifier doesn't actually do anything. Also, thanks to Forge, in-world recipes support NBT Crafting (i.e. crafting output items that have certain NBT data) by adding an optional `nbt` json object to any item stack outputs. One more thing to note is that whenever an ID is required and you want to use something from vanilla, you can omit the "minecraft:" part of the id as it's automatically added by the parser.
 
-## How to make the perfect salad (Ingredient Types)
+# How to make the perfect salad (Ingredient Types)
 
-### RecipeIngredient
+## RecipeIngredient
 
 For recipes with item inputs, so called `RecipeIngredient`s are used. `RecipeIngredient`s are a bit like vanilla ingredients (i.e. they support item tags and single items as well as any combination of the two in the form of an array), however they may carry more useful bits of information (for example a `count`, which is needed because vanilla ingredients only support inputs with a stack size of `1` and a `return_chance`, which determines the likelihood that the ingredient is not used up in the craft). Both of these properties are optional, with `count` being `1` and `return_chance` being `0` by default, so if you really wanted to, you could just use vanilla recipe ingredient syntax and be just fine.
 
@@ -50,7 +48,7 @@ and in some cases, for example if you want to supply an `array` of possible inpu
 
 (I don't really recommend using that last one, though, it makes recipes become really bloated really quickly. Just add the components you need to a single tag if you want to use them in a recipe like this.)
 
-### FluidIngredient
+## FluidIngredient
 
 `FluidIngredient`s are supposed to be an analogue to Vanilla (item) `Ingredient`s, and as such mirror its syntax. You can supply it either a single fluid, a fluid tag, or an array containing any combination of the previous two. As such, a possible FluidIngredient might look like this:
 
@@ -78,7 +76,7 @@ and in some cases, for example if you want to supply an `array` of possible inpu
 ]
 ```
 
-### ~~BlockIngredient~~ (NYI)
+## ~~BlockIngredient~~ (NYI)
 
 As `BlockIngredient`s are not yet a thing (I simply saw no need to implement them yet), recipes that take in block inputs currently just use a simple JSON object that contains the Block(!) ID (**not** the item id, use the `/item_info` command if you are unsure whether block and item id are the same for a given block, it will print the block id if it differs from the item id!), which may look like this:
 
@@ -88,7 +86,7 @@ As `BlockIngredient`s are not yet a thing (I simply saw no need to implement the
 }
 ```
 
-## Tipping the scales in your favour (Weighted Outputs) [This section is WIP]
+# Tipping the scales in your favour (Weighted Outputs) [WIP]
 
 Recipe outputs in this mod are *weighted*, which means that you can have different outputs occurring at different chances, as well as having no output at all (an "empty weight"). The higher an output's weight is, the more likely it is to be chosen out of the pool of all entries (including the empty weight). Depending on the recipe type, you may also roll the same weighted output multiple times (by providing a `rolls` key with a number) as well as determine that for multiple rolls, each possible entry may only be chosen once (this is called a `unique` roll and must be declared with a corresponding flag).
 
