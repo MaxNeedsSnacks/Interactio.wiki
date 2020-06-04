@@ -78,12 +78,31 @@ and in some cases, for example if you want to supply an `array` of possible inpu
 
 ## ~~BlockIngredient~~ (NYI)
 
-As `BlockIngredient`s are not yet a thing (I simply saw no need to implement them yet), recipes that take in block inputs currently just use a simple JSON object that contains the Block(!) ID (**not** the item id, use the `/item_info` command if you are unsure whether block and item id are the same for a given block, it will print the block id if it differs from the item id!), which may look like this:
+`BlockIngredient`s are also a thing now and work almost identically to `FluidIngredient`s and vanilla `Ingredient`s: Just like before, you can pass in blocks, tags and arrays containing any of the two.^
+
+One important thing to note is that you will need to supply **block** ids and/or tags, which may differ from their item form counterparts! (make sure to use the /item_info command if you are unsure what the block id might be)
 
 ```jsonc
 {
-  "block": "netherrack"
+  "block": "netherrack" // (**Block** id "minecraft:netherrack")
 }
+
+...
+
+{
+  "tag": "minecraft:logs" // (**Block** Tag "minecraft:logs")
+}
+
+...
+
+[
+  {
+    "block": "minecraft:stone"
+  },
+  {
+    "tag": "minecraft:stripped_logs"
+  }
+]
 ```
 
 # Tipping the scales in your favour (Weighted Outputs) [WIP]
