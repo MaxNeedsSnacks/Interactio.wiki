@@ -158,6 +158,7 @@ NOTE: These examples are taken straight from my userdev environment and are just
 <details>
   <summary>Block Explosion:</summary><p>
 
+**Please note**: The additional "type" parameter on the weighted output is used to determine whether the recipe should output blocks **or** spawn items in world. It ***cannot*** be omitted unless you are using a single output instead of a weighted one!
 ```jsonc
 {
   "type": "interactio:block_explode",
@@ -165,6 +166,7 @@ NOTE: These examples are taken straight from my userdev environment and are just
     "block": "netherrack"
   },
   "output": {
+    "type": "block",
     "entries": [
       {
         "result": {
