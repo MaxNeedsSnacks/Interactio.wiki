@@ -76,7 +76,7 @@ and in some cases, for example if you want to supply an `array` of possible inpu
 ]
 ```
 
-## ~~BlockIngredient~~ (NYI)
+## BlockIngredient
 
 `BlockIngredient`s are also a thing now and work almost identically to `FluidIngredient`s and vanilla `Ingredient`s: Just like before, you can pass in blocks, tags and arrays containing any of the two.^
 
