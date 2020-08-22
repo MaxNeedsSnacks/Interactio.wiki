@@ -105,7 +105,7 @@ One important thing to note is that you will need to supply **block** ids and/or
 ]
 ```
 
-# Tipping the scales in your favour (Weighted Outputs) [WIP]
+# Tipping the scales in your favour (Weighted Outputs)
 
 Recipe outputs in this mod are *weighted*, which means that you can have different outputs occurring at different chances, as well as having no output at all (an "empty weight"). The higher an output's weight is, the more likely it is to be chosen out of the pool of all entries (including the empty weight). Depending on the recipe type, you may also roll the same weighted output multiple times (by providing a `rolls` key with a number) as well as determine that for multiple rolls, each possible entry may only be chosen once (this is called a `unique` roll and must be declared with a corresponding flag).
 
