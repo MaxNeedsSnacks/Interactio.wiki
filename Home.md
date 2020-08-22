@@ -9,5 +9,5 @@ Currently finished pages:
     * [RecipeIngredient](https://github.com/MaxNeedsSnacks/Interactio/wiki/General-Recipe-Syntax#recipeingredient)
     * [FluidIngredient](https://github.com/MaxNeedsSnacks/Interactio/wiki/General-Recipe-Syntax#fluidngredient)
     * [BlockIngredient](https://github.com/MaxNeedsSnacks/Interactio/wiki/General-Recipe-Syntax#blockingredient)
-  * [Tipping the scales in your favour (Weighted Outputs)](https://github.com/MaxNeedsSnacks/Interactio/wiki/General-Recipe-Syntax#tipping-the-scales-in-your-favour-weighted-outputs-wip)
+  * [Tipping the scales in your favour (Weighted Outputs)](https://github.com/MaxNeedsSnacks/Interactio/wiki/General-Recipe-Syntax#tipping-the-scales-in-your-favour-weighted-outputs)
 * [Examples](https://github.com/MaxNeedsSnacks/Interactio/wiki/Examples-of-In-World-Recipes)
