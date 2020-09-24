@@ -221,3 +221,39 @@ NOTE: These examples are taken straight from my userdev environment and are just
 ```
 </p>
 </details>
+
+<details>
+  <summary>Item Anvil Smashing:</summary><p>
+
+```jsonc
+{
+  "type": "interactio:item_anvil_smashing",
+  "inputs": [
+    {
+      "item": "minecraft:gold_nugget",
+      "count": 9
+    }
+  ],
+  "output": {
+    "entries": [
+      {
+        "result": {
+          "item": "minecraft:gold_ingot"
+        },
+        "weight": 20
+      },
+      {
+        "result": {
+          "item": "minecraft:iron_nugget"
+        },
+        "weight": 10
+      }
+    ],
+    "rolls": 2,
+    "empty_weight": 1
+  },
+  "damage": 1
+}
+```
+</p>
+</details>
