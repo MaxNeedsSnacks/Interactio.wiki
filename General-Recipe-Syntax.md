@@ -48,6 +48,21 @@ and in some cases, for example if you want to supply an `array` of possible inpu
 
 (I don't really recommend using that last one, though, it makes recipes become really bloated really quickly. Just add the components you need to a single tag if you want to use them in a recipe like this.)
 
+On Forge, Ingredients can also have custom types, so you could for example use something like this:
+
+```jsonc
+{
+  "ingredient": {
+    "type": "forge:nbt", // custom ingredient type, only works on forge
+    "item": "ceramics:clay_bucket",
+    "count": 1,
+    "nbt": ""
+  }
+}
+```
+
+to accept only items with some specific nbt data (so in this case, that'd mean **empty** clay buckets (no nbt) specifically).
+
 ## FluidIngredient
 
 `FluidIngredient`s are supposed to be an analogue to Vanilla (item) `Ingredient`s, and as such mirror its syntax. You can supply it either a single fluid, a fluid tag, or an array containing any combination of the previous two. As such, a possible FluidIngredient might look like this:
